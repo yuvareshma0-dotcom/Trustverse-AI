@@ -1,0 +1,11 @@
+.env
+.env.*
+**/.env
+**/.env.*
+node_modules/
+venv/
+.venv/git add .
+__pycache__/
+*.pyc
+dist/
+build/
